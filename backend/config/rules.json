@@ -1,0 +1,31 @@
+{
+  "categories": {
+    "Billing": {
+      "keywords": ["invoice", "charge", "payment", "refund", "billing", "subscription", "price", "cost", "fee", "overcharged", "receipt", "transaction", "credit card", "debit", "plan", "upgrade", "downgrade", "cancel"],
+      "weight": 1.0
+    },
+    "Technical": {
+      "keywords": ["error", "bug", "crash", "broken", "not working", "down", "slow", "freeze", "timeout", "500", "404", "login", "password", "reset", "access", "install", "update", "integration", "api", "connection", "failed", "loading"],
+      "weight": 1.0
+    },
+    "Account": {
+      "keywords": ["account", "profile", "username", "email", "2fa", "two-factor", "locked", "banned", "suspended", "delete account", "close account", "settings", "preferences", "notification", "avatar"],
+      "weight": 1.0
+    },
+    "Feature Request": {
+      "keywords": ["feature", "request", "suggestion", "add", "would be great", "wish", "idea", "improve", "enhancement", "roadmap", "missing", "could you", "please add", "allow", "support for"],
+      "weight": 1.0
+    },
+    "Security": {
+      "keywords": ["hack", "hacked", "breach", "breached", "unauthorized", "compromised", "suspicious", "phishing", "malware", "ransomware", "stolen", "fraud", "identity theft", "security", "vulnerability", "exposed", "data leak"],
+      "weight": 2.0
+    }
+  },
+  "urgencyKeywords": ["urgent", "asap", "immediately", "critical", "emergency", "right now", "broken", "down", "outage", "cannot", "blocked", "production", "loss", "losing", "serious"],
+  "prioritySignals": {
+    "P0": ["outage", "down", "production", "emergency", "critical", "data loss", "hacked", "breach", "compromised", "unauthorized access"],
+    "P1": ["urgent", "asap", "broken", "cannot", "blocked", "failing", "error", "crash"],
+    "P2": ["slow", "issue", "problem", "not working", "intermittent", "sometimes"],
+    "P3": ["question", "wondering", "how do i", "would like", "suggestion", "feature request", "feedback"]
+  }
+}
